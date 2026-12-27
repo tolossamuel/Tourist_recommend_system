@@ -1,0 +1,49 @@
+split,query,relevant
+dev,i like swimming and fishing,Arba Minch|Hawassa|Bahir Dar
+test,somewhere to swim in warm natural water,Alalobed Hot Springs|Awash National Park and Doho Hot Springs|Wonchi|Danakil Depression
+dev,i want to see an active volcano,Danakil Depression
+test,the hottest and most extreme place in the desert,Danakil Depression
+dev,old churches cut into the rock,Lalibela|Gheralta
+test,a church you have to climb a cliff to reach,Gheralta
+dev,where was lucy found,Hadar
+test,fossils of the first humans,Hadar
+dev,ancient obelisks and the queen of sheba,Axum
+test,where is the ark of the covenant kept,Axum
+dev,castles of the old ethiopian kings,Gondar
+test,royal palace and castle ruins,Gondar|Axum|Jimma
+dev,trekking in high cold mountains with rare monkeys,Simien Mountains
+test,see gelada baboons and the ethiopian wolf,Simien Mountains
+dev,feeding wild hyenas at night,Harar
+test,old walled muslim city,Harar
+dev,first mosque and early islam in africa,Negash
+test,islamic history,Negash|Harar
+dev,i love coffee and want to see where it comes from,Kafa|Jimma
+test,coffee farm visit and tasting,Kafa|Jimma
+dev,safari to see elephants,Chebera Churchura National Park|Gambella National Park|Dire Dawa
+test,big herds of wild animals on the savanna,Gambella National Park|Awash National Park and Doho Hot Springs|Chebera Churchura National Park
+dev,see crocodiles and hippos from a boat,Arba Minch|Gambella National Park|Hawassa
+test,hippos in the lake,Arba Minch|Hawassa|Gambella National Park
+dev,meet tribes in the omo valley,Jinka
+test,mursi women with lip plates and tribal life,Jinka
+dev,boat ride to monasteries on an island,Bahir Dar|Wonchi
+test,nile river waterfall,Bahir Dar
+dev,crater lake with green hills and horse riding,Wonchi
+test,quiet lake for a weekend walk and picnic,Wonchi|Hawassa
+dev,big city with museums and a university,Addis-Ababa|Hawassa|Bahir Dar
+test,capital city,Addis-Ababa
+dev,old french railway station,Dire Dawa
+test,colonial style old town in the east,Dire Dawa|Harar
+dev,salt desert with camel caravans,Danakil Depression
+test,colorful sulfur pools,Danakil Depression
+dev,spa and relaxing hot water,Alalobed Hot Springs|Awash National Park and Doho Hot Springs|Jimma|Wonchi|Danakil Depression
+test,hot spring for my health,Alalobed Hot Springs|Awash National Park and Doho Hot Springs|Wonchi|Danakil Depression
+dev,eat fresh fish by the lake,Hawassa|Arba Minch
+test,fish market,Hawassa
+dev,rain forest and wild nature,Kafa|Chebera Churchura National Park
+test,wildlife with waterfalls close to addis ababa,Awash National Park and Doho Hot Springs
+dev,rock climbing,Gheralta
+test,mountain hiking with great views,Simien Mountains|Gheralta|Wonchi
+dev,pilgrimage and orthodox christmas,Lalibela|Axum
+test,orthodox religous history and old monastries,Lalibela|Axum|Gondar|Bahir Dar|Gheralta
+dev,village of weavers and local craft,Arba Minch|Jinka
+test,small villages where i can learn traditional culture,Jinka|Arba Minch|Kafa|Chebera Churchura National Park|Gambella National Park
