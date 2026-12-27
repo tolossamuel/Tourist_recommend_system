@@ -1,7 +1,8 @@
-"""The recommendation API. Run it with `uvicorn app:app`."""
+"""The recommendation API. Run it with `python app.py` or `uvicorn app:app`."""
 
 from typing import Annotated
 
+import uvicorn
 from fastapi import FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -24,3 +25,7 @@ def index():
 def predict_city(query: Annotated[str, Query(max_length=500)]):
     """Up to ten places as [name, [latitude, longitude]], best first."""
     return [[place, COORDINATES[place]] for place, _ in recommender.rank(query)]
+
+
+if __name__ == "__main__":
+    uvicorn.run(app, host="0.0.0.0", port=8000)
